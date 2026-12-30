@@ -4,7 +4,7 @@ A drone takes a picture and has to know what is in it. It can run a small AI mod
 
 We wanted to know when it is worth sending the picture. So we built a small system that decides this for every picture.
 
-This was a project by two students in the Tiny Machine Learning course at Stockholm University, autumn 2026.
+This was a pair project in the Tiny Machine Learning course at Stockholm University, autumn 2026. I built the setup, wrote the code and wrote the report.
 
 ![The Raspberry Pi and the laptop, and what is sent between them](images/setup.png)
 
