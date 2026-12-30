@@ -122,3 +122,7 @@ The server has no login, so only run it on your own network.
 | `pi/dup_check.py` | Looks for test pictures that are almost the same as training pictures |
 | `pi/check_models.py` | Quick test that the models load |
 | `pi/analyze_results.py` | Extra numbers from the saved results |
+
+## License
+
+All rights reserved. You can read the code, but if you want to use any of it, please ask me first and give me credit. See [LICENSE](LICENSE).
